@@ -1,0 +1,23 @@
+{
+  "text": "مدارس زیر امتحانات دی ماه را بهرصورت مجازی برگذار خواهند کرد \n ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ مشاهده‌ی استان‌های مجازی ‼️",
+  "entities": [
+    {
+      "type": "bold",
+      "offset": 0,
+      "length": 128
+    },
+    {
+      "type": "text_link",
+      "offset": 101,
+      "length": 24,
+      "url": "https://t.me/+3KdmZE-5Qsg0YTI0"
+    },
+    {
+      "type": "custom_emoji",
+      "offset": 126,
+      "length": 2,
+      "custom_emoji_id": "5882060168316852526"
+    }
+  ],
+  "updatedAt": 1797069498769
+}
